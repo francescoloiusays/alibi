@@ -1,0 +1,1477 @@
+{
+ "titolo": "La notte di San Martino",
+ "prologo": [
+  {
+   "tipo": "testo",
+   "testo": "A Torrescura, la notte di San Martino, si apre il vino nuovo e si cambia casa. Scadono gli affitti, e per strada, sotto la pioggia, passano famiglie intere con le valigie in mano."
+  },
+  {
+   "tipo": "testo",
+   "testo": "È la notte giusta per portare via qualcosa."
+  },
+  {
+   "tipo": "testo",
+   "testo": "La mattina dopo, al museo civico, c'è un chiodo dove prima c'era un quadro."
+  }
+ ],
+ "capitoli": [
+  {
+   "numero": 1,
+   "titolo": "San Martino",
+   "sottotitolo": "Interroga il brigadiere Quaglia. Giovedì 12 novembre 1953, ore nove."
+  },
+  {
+   "numero": 2,
+   "titolo": "Due versioni",
+   "sottotitolo": "Chi trovi dipende da come hai risposto a Quaglia. Giovedì pomeriggio."
+  },
+  {
+   "numero": 3,
+   "titolo": "Il Canarino",
+   "sottotitolo": "Non interroga nessuno. Notte tra giovedì e venerdì."
+  },
+  {
+   "numero": 4,
+   "titolo": "Il confronto",
+   "sottotitolo": "Parla il professor Rovere. Venerdì 13 novembre, mattina."
+  },
+  {
+   "numero": 5,
+   "titolo": "Il giudice",
+   "sottotitolo": "Interroga il giudice istruttore Sanfelice. Venerdì 13 novembre, sera."
+  }
+ ],
+ "stanze": {
+  "quaglia": {
+   "pagine": [
+    {
+     "titolo": "La Gazzetta di Torrescura",
+     "blocchi": [
+      {
+       "tipo": "titolo",
+       "testo": "RUBATA LA «DAMA COL PAPPAGALLO»"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "Il capolavoro di Girolamo Sbarra, detto lo Strabico, è sparito nella notte dal museo civico. Domani arriva da Roma il perito dell'assicurazione. Il direttore, professor Rovere: «È come se mi avessero portato via una figlia»."
+      },
+      {
+       "tipo": "giornale",
+       "testo": "[i]In breve.[/i] Cinema Aurora: pellicola bruciata alle dieci, pubblico rimborsato. — Osteria del Molo: morto ieri mattina il pappagallo dell'oste, che cantava la Tosca. — Domenica messa per la contessa Altavilla, a tre anni dalla scomparsa."
+      }
+     ]
+    },
+    {
+     "titolo": "La stanza",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Il brigadiere Settimio Quaglia ha un ufficio, una stufa e una macchina da scrivere a cui manca la erre. La aggiunge a penna, ogni volta, con pazienza."
+      },
+      {
+       "tipo": "testo",
+       "testo": "«Due domande e va a casa» dice. «Lei lavora al museo, è normale. La sala l'ho chiusa io, alle sei e mezza, con la ceralacca. Da allora non è entrato nessuno. Nemmeno il direttore, che ci è rimasto male.»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Contro il calamaio c'è una cartolina del museo: la Dama, con il pappagallo sulla spalla. «Ce l'ho da due anni» dice Quaglia. «Mi guarda sempre. Ovunque mi sieda.»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Sotto la finestra passa il tram numero 3. I vetri tremano. La Dama cade a faccia in giù."
+      }
+     ]
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "punto",
+       "testo": "Ieri sera eri [b]al museo[/b]. A museo chiuso."
+      },
+      {
+       "tipo": "punto",
+       "testo": "Per tornare hai preso [b]l'ultimo tram[/b]. A bordo c'erano altre undici persone."
+      },
+      {
+       "tipo": "nascondi",
+       "testo": "il museo",
+       "ancora": "",
+       "puoi": "Puoi dire: a casa, all'osteria, al cinema."
+      },
+      {
+       "tipo": "nota",
+       "testo": "Tutto quello che dici resta. Anche nei prossimi capitoli."
+      }
+     ]
+    }
+   ],
+   "reazione": "Quaglia torna su di due righe. «Aspetti. Qui avevo scritto un'altra cosa. Io scrivo poco, ma scrivo quello che sento.»",
+   "esiti": {
+    "bene": [
+     {
+      "tipo": "testo",
+      "testo": "Quaglia sfila il foglio, lo rilegge e aggiunge nove erre. «Vada, vada. Se mi serve ancora, so dove trovarla.» È una frase gentile. Ci pensi fino a casa."
+     }
+    ],
+    "male": [
+     {
+      "tipo": "testo",
+      "testo": "Quaglia rilegge il foglio due volte. Poi prende la cartolina e la chiude nel cassetto. «Mi dispiace» dice, e sembra vero. «Io con le bugie non ci so fare. Però conosco uno che ci sa fare benissimo.»"
+     }
+    ],
+    "uscito": [
+     {
+      "tipo": "testo",
+      "testo": "«Al museo» ripete Quaglia. «Di notte.» La penna resta a mezz'aria, senza sapere dove mettere la erre."
+     }
+    ]
+   }
+  },
+  "valsecchi": {
+   "pagine": [
+    {
+     "titolo": "La Gazzetta, edizione del pomeriggio",
+     "blocchi": [
+      {
+       "tipo": "titolo",
+       "testo": "SI INDAGA TRA IL PERSONALE DEL MUSEO"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "La Dama era assicurata per dodici milioni. Il professor Rovere esclude che si tratti di un ladro qualunque: «Chi l'ha presa la conosceva bene»."
+      },
+      {
+       "tipo": "giornale",
+       "testo": "[i]In breve.[/i] Tram numero 3: per allagamento, mercoledì sera soppresse tutte le corse dalle dieci a mezzanotte. Regolare soltanto l'ultima, a mezzanotte e venti."
+      }
+     ]
+    },
+    {
+     "titolo": "Cortesia",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Dice che passava di qui. Da Milano, con la pioggia, fino al terzo piano. La dottoressa Irma Valsecchi ha portato i pasticcini. Ne mangia uno in quattro morsi uguali."
+      },
+      {
+       "tipo": "testo",
+       "testo": "«Non sono della polizia» dice. «La polizia cerca un colpevole. Io cerco dodici milioni. È un lavoro più sereno.»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Posa sul tavolo una fotografia: è quella allegata alla polizza, del 1938. La Dama guarda il pappagallo, con un occhio un po' storto. «Lo Strabico li faceva tutti così. Che tenerezza, vero?»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Non prende appunti. Ha già visto i pennelli, la stufa, le due tazze nello scolapiatti. Sotto la finestra passa il 3, e le tazze si toccano."
+      }
+     ],
+     "sottotitolo": "Interroga la dottoressa Valsecchi, nella tua bottega."
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "punto",
+       "testo": "Con te c'era [b]Nina[/b], la custode di notte. Le chiavi le ha lei. Prima di lei le aveva suo padre, per trent'anni, e il posto è suo soltanto finché nessuno si lamenta."
+      },
+      {
+       "tipo": "punto",
+       "testo": "Hai girato la chiave di casa [b]dopo mezzanotte[/b]."
+      },
+      {
+       "tipo": "nascondi",
+       "testo": "Nina",
+       "ancora": "E ancora il museo.",
+       "puoi": "Puoi dire: senza compagnia, con Aldo il fioraio, con la contessa Altavilla."
+      }
+     ]
+    }
+   ],
+   "reazione": "Niente. Mescola il tè.",
+   "esiti": {
+    "bene": [
+     {
+      "tipo": "testo",
+      "testo": "Si infila i guanti, un dito alla volta. «Non ha sbagliato una parola» dice. «La gente sincera, di solito, qualcosa sbaglia.» Sorride. I pasticcini te li lascia.",
+      "se": "zero_segni"
+     },
+     {
+      "tipo": "testo",
+      "testo": "«Ha sbagliato una cosa sola. Si vede che ci tiene.»",
+      "se": "un_segno"
+     }
+    ],
+    "male": [
+     {
+      "tipo": "testo",
+      "testo": "Si infila i guanti, un dito alla volta. «Ci sono cose che non stanno insieme» dice. «Non le dico quali. Così stanotte ha qualcosa a cui pensare.»"
+     }
+    ],
+    "uscito": [
+     {
+      "tipo": "testo",
+      "testo": "«Nina» ripete, piano, come si prova una parola straniera. Guarda le due tazze nello scolapiatti. «Grazie del tè.»"
+     }
+    ],
+    "sempre": [
+     {
+      "tipo": "testo",
+      "testo": "Alle nove bussano. In questura è arrivata una lettera anonima, battuta a macchina senza un errore: [i]«Chiedete a chi restaura. Cui prodest?»[/i] Sulle scale ti aspetta un commissario con i baffi. Non dice buonasera."
+     }
+    ]
+   }
+  },
+  "malaspina": {
+   "pagine": [
+    {
+     "titolo": "La Gazzetta, edizione del pomeriggio",
+     "blocchi": [
+      {
+       "tipo": "titolo",
+       "testo": "SI INDAGA TRA IL PERSONALE DEL MUSEO"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "La Dama era assicurata per dodici milioni. Il professor Rovere esclude che si tratti di un ladro qualunque: «Chi l'ha presa la conosceva bene»."
+      },
+      {
+       "tipo": "giornale",
+       "testo": "[i]In breve.[/i] Tram numero 3: per allagamento, mercoledì sera soppresse tutte le corse dalle dieci a mezzanotte. Regolare soltanto l'ultima, a mezzanotte e venti."
+      }
+     ]
+    },
+    {
+     "titolo": "La lampada",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Nella stanza ci sono due sedie. Una è comoda. Il commissario Ettore Malaspina ci ha messo sopra il cappello."
+      },
+      {
+       "tipo": "testo",
+       "testo": "«Quaglia è un brav'uomo» dice. «Io ho altre qualità.» Abbassa la lampada finché di lui non restano che i baffi."
+      },
+      {
+       "tipo": "testo",
+       "testo": "Sbatte sul tavolo una fotografia: è quella della polizza, del 1938. La Dama guarda il pappagallo, con un occhio un po' storto. «Dodici milioni» dice. «E non ci guarda nemmeno in faccia.»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Sotto la finestra passa il 3. La lampada oscilla. Lui no."
+      }
+     ],
+     "sottotitolo": "Interroga il commissario Malaspina, in questura."
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "punto",
+       "testo": "Con te c'era [b]Nina[/b], la custode di notte. Le chiavi le ha lei. Prima di lei le aveva suo padre, per trent'anni, e il posto è suo soltanto finché nessuno si lamenta."
+      },
+      {
+       "tipo": "punto",
+       "testo": "Hai girato la chiave di casa [b]dopo mezzanotte[/b]."
+      },
+      {
+       "tipo": "nascondi",
+       "testo": "Nina",
+       "ancora": "E ancora il museo.",
+       "puoi": "Puoi dire: senza compagnia, con Aldo il fioraio, con la contessa Altavilla."
+      }
+     ]
+    }
+   ],
+   "reazione": "La mano arriva sul tavolo prima della voce. «Bugia.» Il verbale lo tiene in testa, e la sua testa non perdona.",
+   "esiti": {
+    "bene": [
+     {
+      "tipo": "testo",
+      "testo": "Malaspina si rimette il cappello. La sedia comoda adesso è libera, ma nessuno te la offre. «Risponde bene» dice. «Troppo bene. Stanotte dorme qui.»"
+     }
+    ],
+    "male": [
+     {
+      "tipo": "testo",
+      "testo": "«Rifacciamo da capo» dice. Poi guarda l'orologio. «Domani. Stanotte la tengo al fresco. Fa bene alla memoria.»"
+     }
+    ],
+    "uscito": [
+     {
+      "tipo": "testo",
+      "testo": "«Nina.» Se lo scrive sul palmo della mano, grande, in modo che tu possa leggerlo."
+     }
+    ]
+   }
+  },
+  "canarino": {
+   "pagine": [
+    {
+     "titolo": "Mezza pagina di giornale",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "In cella la Gazzetta la usano per tappare la finestra. Se ne legge un pezzo:"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "…la stessa notte svaligiata la farmacia di fronte al museo. Il ladro, sorpreso all'alba, è già…"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "…sui gradini dietro il museo, bucce di castagna ancora fresche. Gli inquirenti…"
+      }
+     ]
+    },
+    {
+     "titolo": "La stanza",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Due brande. Su quella di sotto c'è un uomo piccolo, in camicia gialla, che fischietta la Tosca."
+      },
+      {
+       "tipo": "testo",
+       "testo": "«Egisto Bo» dice. «Detto il Canarino. Per via della camicia.» Ti fa posto. «Io, farmacia. Due scatole di aspirine e la cassa. E tu?»"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Divide con te un'arancia. Ha una coperta in più, le unghie pulite e i lacci alle scarpe. A te i lacci li hanno tolti all'ingresso."
+      },
+      {
+       "tipo": "testo",
+       "testo": "Fuori, lontano, passa l'ultimo tram."
+      }
+     ]
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "punto",
+       "testo": "In mano avevi [b]una valigia[/b]. Dentro c'era il quadro."
+      },
+      {
+       "tipo": "punto",
+       "testo": "Per cena, [b]castagne[/b]: un cartoccio in due, sui gradini dietro il museo, aspettando che spiovesse."
+      },
+      {
+       "tipo": "nascondi",
+       "testo": "la valigia",
+       "ancora": "E ancora Nina, e ancora il museo.",
+       "puoi": "Puoi dire: niente in mano, un ombrello, dei fiori."
+      }
+     ]
+    }
+   ],
+   "reazione": "Il Canarino smette di fischiettare. Per un attimo solo.",
+   "esiti": {
+    "bene": [
+     {
+      "tipo": "testo",
+      "testo": "Verso le quattro il Canarino smette di fischiettare. «Non mi hai detto niente» dice al buio. «Sai quanta gente mi racconta tutto per un'arancia?»"
+     },
+     {
+      "tipo": "testo",
+      "testo": "Poi, più piano: «Dalla farmacia si vede la porta del museo. Alle undici, quando dentro non c'era più nessuno, è arrivato un signore col cappello. È uscito a mani vuote, imprecando in latino. Io, se me lo chiedono, dormivo.»"
+     }
+    ],
+    "male": [
+     {
+      "tipo": "testo",
+      "testo": "La mattina la branda di sotto è vuota. Sul cuscino c'è una buccia d'arancia. In fondo al corridoio qualcuno fischietta la Tosca, e una macchina da scrivere senza erre cerca di stargli dietro."
+     }
+    ],
+    "uscito": [
+     {
+      "tipo": "testo",
+      "testo": "«Una valigia» ripete il Canarino. Si alza, bussa due volte alla porta, e la porta si apre. «Buonanotte» ti dice. È l'unica cosa sincera della serata."
+     }
+    ]
+   }
+  },
+  "rovere": {
+   "pagine": [
+    {
+     "titolo": "La Gazzetta di Torrescura",
+     "blocchi": [
+      {
+       "tipo": "titolo",
+       "testo": "ARRIVA IL PERITO, MANCA IL QUADRO"
+      },
+      {
+       "tipo": "giornale",
+       "testo": "Il professor Rovere: «Ho piena fiducia nei miei collaboratori. Fino a prova contraria»."
+      },
+      {
+       "tipo": "giornale",
+       "testo": "[i]In breve.[/i] Il cinema Aurora riapre stasera con lo stesso film, stavolta fino alla fine."
+      },
+      {
+       "tipo": "giornale",
+       "testo": "[i]In breve.[/i] Un fioraio si è presentato in questura per confermare l'alibi di un amico. Gli agenti non glielo avevano ancora chiesto.",
+       "se": "aldo"
+      }
+     ]
+    },
+    {
+     "titolo": "La stanza",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Due sedie, una di fronte all'altra. Stavolta sono scomode tutte e due."
+      },
+      {
+       "tipo": "testo",
+       "testo": "Il professor Anselmo Rovere ha un cappotto di cammello, una sciarpa bianca e una tosse che usa come punteggiatura. In fondo alla stanza c'è Quaglia, con la sua macchina da scrivere."
+      },
+      {
+       "tipo": "testo",
+       "testo": "Accanto alla finestra, la dottoressa Valsecchi si sfila i guanti. «Racconti la sua serata, professore. E lei ascolti. Se qualcosa non torna, me lo dica.»",
+       "se": "cortesia"
+      },
+      {
+       "tipo": "testo",
+       "testo": "Malaspina resta in piedi, col cappello in testa. «Parli, professore. E lei ascolti. Se sente una bugia, alzi la mano. Se ne intende.»",
+       "se": "lampada"
+      },
+      {
+       "tipo": "testo",
+       "testo": "È la prima volta che le domande non sono per te."
+      }
+     ]
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "punto",
+       "testo": "Il quadro nella valigia [b]è un falso. Lo hai dipinto tu.[/b]"
+      },
+      {
+       "tipo": "punto",
+       "testo": "Tre anni fa Rovere ti chiese una copia, «per le scuole». La consegnasti di sera. Da allora, sul chiodo, c'è la tua."
+      },
+      {
+       "tipo": "punto",
+       "testo": "Mentre la copiavi hai corretto una cosa sola, per gentilezza: l'occhio storto."
+      },
+      {
+       "tipo": "testo",
+       "testo": "[b]Regola nuova.[/b] Il professore racconta. Tu rispondi [b]È vero[/b] o [b]Mente[/b]. Un'accusa vale solo se si può dimostrare: con una frase detta da lui, o con qualcosa che hai visto, letto o sentito in questi giorni. Saperlo e basta non conta."
+      }
+     ]
+    }
+   ],
+   "frasi": [
+    {
+     "testo": "Mercoledì sono rincasato alle otto, e non ho più messo piede fuori.",
+     "mente": false,
+     "perche": "Il Canarino ha visto un signore col cappello, ma «dormiva»: non è una prova"
+    },
+    {
+     "testo": "Ho cenato con mia moglie. Castagne e vino nuovo, come vuole la tradizione.",
+     "mente": false,
+     "perche": ""
+    },
+    {
+     "testo": "Il perito lo ha voluto l'assicurazione. Io non avevo niente in contrario.",
+     "mente": false,
+     "perche": "Era sul giornale"
+    },
+    {
+     "testo": "Verso le undici, passando davanti al museo, ho visto la luce accesa.",
+     "mente": true,
+     "perche": "Alle otto era in casa, e non è più uscito: frase 1",
+     "scoperta": "Rovere tossisce. Una tosse lunga, con dentro una virgola. «Mi sarò confuso.»"
+    },
+    {
+     "testo": "La mattina mi ha telefonato il brigadiere. Erano quasi le sette.",
+     "mente": false,
+     "perche": ""
+    },
+    {
+     "testo": "Sono corso in sala. La cornice era per terra, ancora bagnata.",
+     "mente": true,
+     "perche": "La sala era sigillata dalle sei e mezza: capitolo 1",
+     "scoperta": "In fondo alla stanza Quaglia alza la testa. «Ma la sala l'ho chiusa io» dice. «Con la ceralacca.» Non lo dice a nessuno in particolare."
+    },
+    {
+     "testo": "Quel quadro lo conosco da vent'anni. Lo descriverei a occhi chiusi.",
+     "mente": false,
+     "perche": ""
+    },
+    {
+     "testo": "Il pappagallo sulla spalla, la mano sul ventaglio, e quegli occhi dritti nei suoi.",
+     "mente": true,
+     "perche": "Nella foto del 1938 la Dama guarda il pappagallo: capitolo 2",
+     "scoperta": "Qualcuno posa la fotografia del 1938 accanto alla cartolina di Quaglia. In una la Dama guarda il pappagallo. Nell'altra guarda voi. Nessuno parla. Fuori passa il tram."
+    },
+    {
+     "testo": "Copie? Mai chieste a nessuno. A che scopo?",
+     "mente": false,
+     "perche": "È la bugia più grossa. Ma se la accusi, ti tradisci",
+     "accusa": "«E lei come fa a saperlo?» chiede Rovere, piano. Per la prima volta sorride."
+    }
+   ],
+   "senza_prove": "«Le risulta?» Non ti risulta. Lo sai e basta. È diverso.",
+   "esiti": {
+    "bene": [
+     {
+      "tipo": "testo",
+      "testo": "Il professor Rovere chiede un bicchiere d'acqua. Poi un avvocato. In quest'ordine."
+     }
+    ],
+    "male": [
+     {
+      "tipo": "testo",
+      "testo": "Uscendo, Rovere ti stringe la mano. «Coraggio» dice. «La verità viene sempre a galla.» Ha la mano perfettamente asciutta."
+     }
+    ]
+   }
+  },
+  "giudice": {
+   "pagine": [
+    {
+     "titolo": "La Gazzetta",
+     "blocchi": [
+      {
+       "tipo": "giornale",
+       "testo": "Edizione straordinaria. Il titolo non c'è ancora: in tipografia aspettano te."
+      }
+     ]
+    },
+    {
+     "titolo": "La stanza",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "Il giudice Leonida Sanfelice ci vede poco. Per questo, dicono, ascolta tutto."
+      },
+      {
+       "tipo": "testo",
+       "testo": "Sul tavolo ha i verbali di due giorni, e un cancelliere che glieli legge. Non c'è una lampada puntata. Non c'è un orologio."
+      },
+      {
+       "tipo": "testo",
+       "testo": "«Sono venuto in tram» dice. «Il 3. Mi sono seduto in fondo. Scomodissimo: c'era qualcosa sotto il sedile.»"
+      }
+     ]
+    },
+    {
+     "titolo": "Quello che sai solo tu",
+     "blocchi": [
+      {
+       "tipo": "testo",
+       "testo": "La valigia è dove l'hai lasciata: [b]sotto l'ultimo sedile del tram numero 3[/b]. Da due giorni passa davanti alla questura ogni venti minuti."
+      }
+     ]
+    }
+   ],
+   "reazione": "«Strano» dice il giudice. «La voce era la sua.»",
+   "frasi": {
+    "luogo": "A Quaglia parlò di una sera […]. È così?",
+    "compagnia": "Qui leggo che con lei c'era […]. Lo conferma?",
+    "rientro": "Tornò a casa […]. Giusto?",
+    "mezzo": "Si mosse […]. È esatto?",
+    "oggetto": "Al signor Bo disse che in mano aveva […]. È vero?",
+    "cena": "Per cena, […]. Conferma anche questo?"
+   },
+   "intermezzo": [
+    {
+     "tipo": "testo",
+     "testo": "Il cancelliere esce a prendere il caffè. Il giudice si toglie gli occhiali."
+    },
+    {
+     "tipo": "testo",
+     "testo": "«Adesso non scrive nessuno» dice. «Le faccio tre domande. Non servono a me.»"
+    }
+   ],
+   "domande": [
+    {
+     "testo": "Il quadro lo ha portato via lei?",
+     "si": "Annuisce, come si fa con un treno in orario.",
+     "no": "Il giudice si rimette gli occhiali."
+    },
+    {
+     "testo": "Qualcuno la aiutava?",
+     "si": "Aspetta il nome. Glielo dici.",
+     "no": "Sorride appena. «Peccato. Pesava molto?»"
+    },
+    {
+     "testo": "Quel quadro lo aveva dipinto lei?",
+     "si": "Resta in silenzio tutto il tempo che il tram impiega a passare.",
+     "no": "Chiude il fascicolo con due mani."
+    }
+   ],
+   "porta": {
+    "testo": "Nessuno ha forzato la porta. Se mi dice chi l'ha aperta, stasera va a casa. Me lo dice?",
+    "si": "Aspetta il nome. Glielo dici.",
+    "no": "Fa un cenno verso la porta. È aperta."
+   }
+  }
+ },
+ "domande": [
+  {
+   "id": "quaglia_casa",
+   "stanza": "quaglia",
+   "testo": "Ieri sera era a casa sua?",
+   "condizione": {
+    "luogo": [
+     "casa"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_fuori",
+   "stanza": "quaglia",
+   "testo": "Ha messo il naso fuori, con quella pioggia?",
+   "condizione": {
+    "luogo": [
+     "museo",
+     "cinema",
+     "osteria"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_cinema",
+   "stanza": "quaglia",
+   "testo": "Al cinema Aurora c'era anche lei?",
+   "condizione": {
+    "luogo": [
+     "cinema"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_osteria",
+   "stanza": "quaglia",
+   "testo": "Era all'Osteria del Molo?",
+   "condizione": {
+    "luogo": [
+     "osteria"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_locale",
+   "stanza": "quaglia",
+   "testo": "Era in un locale? Cinema, osteria…",
+   "condizione": {
+    "luogo": [
+     "cinema",
+     "osteria"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_cartolina",
+   "stanza": "quaglia",
+   "testo": "Il museo, ieri sera, lo ha visto solo in cartolina?",
+   "condizione": {
+    "luogo": [
+     "casa",
+     "cinema",
+     "osteria"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_museo",
+   "stanza": "quaglia",
+   "testo": "Al museo, ieri sera, c'era?",
+   "condizione": {
+    "luogo": [
+     "museo"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_tram",
+   "stanza": "quaglia",
+   "testo": "Ha preso il tram?",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_tram3",
+   "stanza": "quaglia",
+   "testo": "Il 3, quello che ci fa ballare i vetri: c'era sopra, ieri sera?",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_piedi",
+   "stanza": "quaglia",
+   "testo": "Ha fatto la strada a piedi?",
+   "condizione": {
+    "mezzo": [
+     "piedi"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_auto",
+   "stanza": "quaglia",
+   "testo": "Ha preso un'automobile?",
+   "condizione": {
+    "mezzo": [
+     "auto"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_ruote",
+   "stanza": "quaglia",
+   "testo": "Ha viaggiato su ruote? Tram, automobile…",
+   "condizione": {
+    "mezzo": [
+     "tram",
+     "auto"
+    ]
+   }
+  },
+  {
+   "id": "quaglia_r_cinema",
+   "stanza": "quaglia",
+   "testo": "Qui ho scritto “ea al cinema”. La erre la metto dopo. Giusto?",
+   "condizione": {
+    "luogo": [
+     "cinema"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "cinema"
+   }
+  },
+  {
+   "id": "quaglia_r_osteria",
+   "stanza": "quaglia",
+   "testo": "“Osteia del Molo”. È quello che mi ha detto?",
+   "condizione": {
+    "luogo": [
+     "osteria"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "osteria"
+   }
+  },
+  {
+   "id": "quaglia_r_casa",
+   "stanza": "quaglia",
+   "testo": "“A casa, tutta la sea”. Confema? Scusi: conferma?",
+   "condizione": {
+    "luogo": [
+     "casa"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "casa"
+   }
+  },
+  {
+   "id": "quaglia_r_tram",
+   "stanza": "quaglia",
+   "testo": "“Tam”. Cioè, tram. Va bene?",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "mezzo": "tram"
+   }
+  },
+  {
+   "id": "valsecchi_solo",
+   "stanza": "valsecchi",
+   "testo": "Una serata in solitudine?",
+   "condizione": {
+    "compagnia": [
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_qualcuno",
+   "stanza": "valsecchi",
+   "testo": "C'era qualcuno con lei?",
+   "condizione": {
+    "compagnia": [
+     "nina",
+     "aldo",
+     "contessa"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_donna",
+   "stanza": "valsecchi",
+   "testo": "C'era una donna con lei?",
+   "condizione": {
+    "compagnia": [
+     "nina",
+     "contessa"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_nina",
+   "stanza": "valsecchi",
+   "testo": "La signorina Nina, la custode. Ieri sera eravate insieme?",
+   "condizione": {
+    "compagnia": [
+     "nina"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_aldo",
+   "stanza": "valsecchi",
+   "testo": "Aldo, il fioraio, parla di lei con tanto affetto. La sera l'ha passata con lui?",
+   "condizione": {
+    "compagnia": [
+     "aldo"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_contessa",
+   "stanza": "valsecchi",
+   "testo": "La contessa Altavilla era con lei? Qui la nominano tutti.",
+   "condizione": {
+    "compagnia": [
+     "contessa"
+    ]
+   },
+   "smentita": "Domenica messa per la contessa Altavilla, a tre anni dalla scomparsa."
+  },
+  {
+   "id": "valsecchi_mezzanotte",
+   "stanza": "valsecchi",
+   "testo": "A mezzanotte era già a casa?",
+   "condizione": {
+    "rientro": [
+     "mai",
+     "dieci",
+     "mezzanotte"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_dieci",
+   "stanza": "valsecchi",
+   "testo": "Alle dieci di sera era qui, in questa stanza?",
+   "condizione": {
+    "rientro": [
+     "mai",
+     "dieci"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_tardi",
+   "stanza": "valsecchi",
+   "testo": "Ha girato la chiave di casa dopo mezzanotte?",
+   "condizione": {
+    "rientro": [
+     "tardi"
+    ]
+   }
+  },
+  {
+   "id": "valsecchi_alibi_cinema",
+   "stanza": "valsecchi",
+   "testo": "Il brigadiere mi ha letto il verbale, un po' a fatica. Era al cinema?",
+   "condizione": {
+    "luogo": [
+     "cinema"
+    ]
+   },
+   "ricapitola": true
+  },
+  {
+   "id": "valsecchi_alibi_casa",
+   "stanza": "valsecchi",
+   "testo": "Il brigadiere mi ha letto il verbale, un po' a fatica. Era a casa?",
+   "condizione": {
+    "luogo": [
+     "casa"
+    ]
+   },
+   "ricapitola": true
+  },
+  {
+   "id": "valsecchi_alibi_osteria",
+   "stanza": "valsecchi",
+   "testo": "Il brigadiere mi ha letto il verbale, un po' a fatica. Era all'osteria?",
+   "condizione": {
+    "luogo": [
+     "osteria"
+    ]
+   },
+   "ricapitola": true
+  },
+  {
+   "id": "valsecchi_tram",
+   "stanza": "valsecchi",
+   "testo": "Mi diceva del tram. Lo ha preso davvero?",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ]
+   },
+   "premessa": {
+    "mezzo": "tram"
+   }
+  },
+  {
+   "id": "valsecchi_film",
+   "stanza": "valsecchi",
+   "testo": "Com'è romantico, quel film. Lo ha visto finire?",
+   "condizione": {},
+   "smentita": "Cinema Aurora: pellicola bruciata alle dieci, pubblico rimborsato.",
+   "premessa": {
+    "luogo": "cinema"
+   }
+  },
+  {
+   "id": "valsecchi_pappagallo",
+   "stanza": "valsecchi",
+   "testo": "E il pappagallo dell'oste? Mercoledì sera lo ha sentito cantare?",
+   "condizione": {},
+   "smentita": "Osteria del Molo: morto ieri mattina il pappagallo dell'oste, che cantava la Tosca.",
+   "premessa": {
+    "luogo": "osteria"
+   }
+  },
+  {
+   "id": "malaspina_solo",
+   "stanza": "malaspina",
+   "testo": "Era senza compagnia?",
+   "condizione": {
+    "compagnia": [
+     "solo"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_qualcuno",
+   "stanza": "malaspina",
+   "testo": "Con lei c'era qualcuno. Sì o no?",
+   "condizione": {
+    "compagnia": [
+     "nina",
+     "aldo",
+     "contessa"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_donna",
+   "stanza": "malaspina",
+   "testo": "Una donna?",
+   "condizione": {
+    "compagnia": [
+     "nina",
+     "contessa"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_nina",
+   "stanza": "malaspina",
+   "testo": "Nina, la custode. Era con lei?",
+   "condizione": {
+    "compagnia": [
+     "nina"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_aldo",
+   "stanza": "malaspina",
+   "testo": "Aldo, il fioraio?",
+   "condizione": {
+    "compagnia": [
+     "aldo"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_contessa",
+   "stanza": "malaspina",
+   "testo": "La contessa Altavilla?",
+   "condizione": {
+    "compagnia": [
+     "contessa"
+    ]
+   },
+   "smentita": "Domenica messa per la contessa Altavilla, a tre anni dalla scomparsa."
+  },
+  {
+   "id": "malaspina_mezzanotte",
+   "stanza": "malaspina",
+   "testo": "A mezzanotte era a casa?",
+   "condizione": {
+    "rientro": [
+     "mai",
+     "dieci",
+     "mezzanotte"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_dieci",
+   "stanza": "malaspina",
+   "testo": "Alle dieci era a casa?",
+   "condizione": {
+    "rientro": [
+     "mai",
+     "dieci"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_tardi",
+   "stanza": "malaspina",
+   "testo": "È rientrata gente tardi, nel suo palazzo. Dopo mezzanotte. Era lei?",
+   "condizione": {
+    "rientro": [
+     "tardi"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_alibi_cinema",
+   "stanza": "malaspina",
+   "testo": "A Quaglia ha detto “cinema”. Lo ripete a me?",
+   "condizione": {
+    "luogo": [
+     "cinema"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "cinema"
+   }
+  },
+  {
+   "id": "malaspina_alibi_casa",
+   "stanza": "malaspina",
+   "testo": "A Quaglia ha detto “casa”. Lo ripete a me?",
+   "condizione": {
+    "luogo": [
+     "casa"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "casa"
+   }
+  },
+  {
+   "id": "malaspina_alibi_osteria",
+   "stanza": "malaspina",
+   "testo": "A Quaglia ha detto “osteria”. Lo ripete a me?",
+   "condizione": {
+    "luogo": [
+     "osteria"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "osteria"
+   }
+  },
+  {
+   "id": "malaspina_tram",
+   "stanza": "malaspina",
+   "testo": "Il tram. Lo ha preso?",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_film",
+   "stanza": "malaspina",
+   "testo": "Il film. Lo ha visto finire?",
+   "condizione": {},
+   "smentita": "Cinema Aurora: pellicola bruciata alle dieci, pubblico rimborsato.",
+   "premessa": {
+    "luogo": "cinema"
+   }
+  },
+  {
+   "id": "malaspina_pappagallo",
+   "stanza": "malaspina",
+   "testo": "Cantava bene, il pappagallo, mercoledì sera?",
+   "condizione": {},
+   "smentita": "Osteria del Molo: morto ieri mattina il pappagallo dell'oste, che cantava la Tosca.",
+   "premessa": {
+    "luogo": "osteria"
+   }
+  },
+  {
+   "id": "canarino_niente",
+   "stanza": "canarino",
+   "testo": "Ma giravi a mani vuote?",
+   "condizione": {
+    "oggetto": [
+     "niente"
+    ]
+   }
+  },
+  {
+   "id": "canarino_ombrello",
+   "stanza": "canarino",
+   "testo": "L'ombrello, almeno, ce l'avevi?",
+   "condizione": {
+    "oggetto": [
+     "ombrello"
+    ]
+   }
+  },
+  {
+   "id": "canarino_valigia",
+   "stanza": "canarino",
+   "testo": "Avevi una valigia anche tu, come mezza città?",
+   "condizione": {
+    "oggetto": [
+     "valigia"
+    ]
+   }
+  },
+  {
+   "id": "canarino_fiori",
+   "stanza": "canarino",
+   "testo": "Portavi dei fiori?",
+   "condizione": {
+    "oggetto": [
+     "fiori"
+    ]
+   }
+  },
+  {
+   "id": "canarino_mangiato",
+   "stanza": "canarino",
+   "testo": "Hai mangiato qualcosa, mercoledì sera?",
+   "condizione": {
+    "cena": [
+     "castagne",
+     "zuppa",
+     "pesce"
+    ]
+   }
+  },
+  {
+   "id": "canarino_castagne",
+   "stanza": "canarino",
+   "testo": "Castagne. A San Martino si mangiano castagne. Ho indovinato?",
+   "condizione": {
+    "cena": [
+     "castagne"
+    ]
+   }
+  },
+  {
+   "id": "canarino_zuppa",
+   "stanza": "canarino",
+   "testo": "Una zuppa? Con quel freddo ci voleva una zuppa. L'hai mangiata?",
+   "condizione": {
+    "cena": [
+     "zuppa"
+    ]
+   }
+  },
+  {
+   "id": "canarino_pesce",
+   "stanza": "canarino",
+   "testo": "Pesce?",
+   "condizione": {
+    "cena": [
+     "pesce"
+    ]
+   }
+  },
+  {
+   "id": "canarino_museo",
+   "stanza": "canarino",
+   "testo": "Dai, qui siamo tra noi. Eri al museo?",
+   "condizione": {
+    "luogo": [
+     "museo"
+    ]
+   }
+  },
+  {
+   "id": "canarino_nina",
+   "stanza": "canarino",
+   "testo": "Nina la conosco, brava ragazza. Era con te?",
+   "condizione": {
+    "compagnia": [
+     "nina"
+    ]
+   }
+  },
+  {
+   "id": "canarino_tardi",
+   "stanza": "canarino",
+   "testo": "Dopo mezzanotte eri ancora in giro?",
+   "condizione": {
+    "rientro": [
+     "tardi"
+    ]
+   }
+  },
+  {
+   "id": "canarino_alibi_cinema",
+   "stanza": "canarino",
+   "testo": "E la storia del cinema è vera?",
+   "condizione": {
+    "luogo": [
+     "cinema"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "cinema"
+   },
+   "dopo": "Non ricordi di avergli parlato del cinema."
+  },
+  {
+   "id": "canarino_alibi_casa",
+   "stanza": "canarino",
+   "testo": "E la storia che eri a casa è vera?",
+   "condizione": {
+    "luogo": [
+     "casa"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "casa"
+   },
+   "dopo": "Non ricordi di avergli parlato di casa tua."
+  },
+  {
+   "id": "canarino_alibi_osteria",
+   "stanza": "canarino",
+   "testo": "E la storia dell'osteria è vera?",
+   "condizione": {
+    "luogo": [
+     "osteria"
+    ]
+   },
+   "ricapitola": true,
+   "premessa": {
+    "luogo": "osteria"
+   },
+   "dopo": "Non ricordi di avergli parlato dell'osteria."
+  }
+ ],
+ "prove": [
+  {
+   "id": "valsecchi_undici",
+   "stanza": "valsecchi",
+   "testo": "Undici persone l'hanno vista sull'ultimo tram. Undici. Ho contato due volte.",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ],
+    "rientro": [
+     "tardi"
+    ]
+   }
+  },
+  {
+   "id": "malaspina_undici",
+   "stanza": "malaspina",
+   "testo": "Undici testimoni la mettono sull'ultimo tram. Undici.",
+   "condizione": {
+    "mezzo": [
+     "tram"
+    ],
+    "rientro": [
+     "tardi"
+    ]
+   }
+  }
+ ],
+ "finali": [
+  {
+   "numero": 1,
+   "titolo": "Lo sguardo",
+   "libero": true,
+   "riga": "Hai detto la verità, e hai smascherato Rovere.",
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Al capolinea del 3 siete in quattro, intorno a una valigia. La Dama vi guarda dritto negli occhi, uno per uno."
+    },
+    {
+     "tipo": "testo",
+     "testo": "«È un falso» dici."
+    },
+    {
+     "tipo": "testo",
+     "testo": "«È bellissimo» dice Quaglia."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Rovere lo fermano alla stazione. In tasca ha un biglietto di sola andata e una ricevuta: l'originale venduto nel 1950 alla contessa Altavilla, due settimane prima del suo funerale. A te toccano una ramanzina e una multa. A Nina resta il mazzo di chiavi."
+    },
+    {
+     "tipo": "testo",
+     "testo": "A primavera arriva una cartolina da Lisbona, senza firma. La Dama, quella vera, guarda il pappagallo. Dietro c'è scritto soltanto: «Nella sua, lo sguardo era più gentile»."
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "titolo": "Il chiodo",
+   "libero": true,
+   "riga": "Hai negato, e nessuno ha trovato una crepa.",
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Archiviato. Nessun indizio, nessun colpevole. L'assicurazione paga, il perito torna a Roma, e Rovere fa ridipingere l'ingresso."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Una domenica prendi il 3 fino al capolinea e scendi con una valigia."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Il professore ti saluta ogni mattina, con cordialità. Tu ricambi. Sapete tutti e due quello che sa l'altro, e nessuno dei due può dirlo. È quasi un'amicizia."
+    },
+    {
+     "tipo": "testo",
+     "testo": "In sala hanno lasciato il chiodo. I visitatori si fermano, chiedono che cosa ci fosse. Tu lo descrivi bene: il ventaglio, il pappagallo, la luce. Quando ti chiedono dove guardasse, cambi discorso."
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "titolo": "Due tazze",
+   "libero": true,
+   "riga": "Hai negato, ma il nome di Nina era già sul tavolo.",
+   "riga_se": {
+    "nome_fatto": "Hai negato, e hai fatto il nome di Nina."
+   },
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Ti restituiscono i lacci delle scarpe. «Le chiavi le aveva la custode» dice il giudice. «Lei può andare.»"
+    },
+    {
+     "tipo": "testo",
+     "testo": "In corridoio la incroci, tra due agenti. Non dice niente. Ti guarda dritto negli occhi, e non smette. Capisci all'improvviso perché lo Strabico, le sue signore, le faceva guardare altrove."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Fuori ha smesso di piovere. Il 3 passa vuoto. Tu vai a piedi."
+    },
+    {
+     "tipo": "testo",
+     "testo": "A casa, nello scolapiatti, ci sono ancora due tazze."
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "titolo": "L'ultimo tram",
+   "libero": false,
+   "riga": "Hai confessato il furto, ma non il falso.",
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Due anni e quattro mesi, per il furto di un capolavoro che era già sparito da tre anni."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Del falso non parli. Se ne parlassi, chiederebbero chi ti ha aperto la porta. Nina ti scrive ogni mese. Non dice mai niente di importante, ma chiude tutte le lettere con l'orario del tram.",
+     "se": "senza_nina"
+    },
+    {
+     "tipo": "testo",
+     "testo": "Nina è due piani più sotto. Non scrive. Un giorno ti arriva dalla cucina un cartoccio di castagne. È la metà esatta.",
+     "se": "con_nina"
+    },
+    {
+     "tipo": "testo",
+     "testo": "La sera, a mezzanotte e venti, dalla finestra si sente passare il 3. La valigia è ancora là sotto. Prima o poi qualcuno scenderà con quella in mano, e la Dama lo guarderà dritto negli occhi."
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "titolo": "Una mano eccellente",
+   "libero": false,
+   "riga": "Hai detto la verità, ma Rovere ne è uscito intatto.",
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Al processo il professore parla per un'ora. Non ha mai visto una copia così. «Una mano eccellente» dice alla corte. «Che peccato.» È la recensione migliore della tua vita."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Falso, furto e truffa: tre anni. Quando dici che l'originale esiste ancora, da qualche parte, il pubblico ministero sorride. Nessuno lo cercherà."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Il mazzo di chiavi, adesso, ce l'ha un cugino del professore.",
+     "se": "con_nina"
+    },
+    {
+     "tipo": "testo",
+     "testo": "In carcere ti chiedono una santa per la cappella. Ci lavori tutto l'inverno. Il cappellano dice che è venuta bene, solo che ha un occhio un po' storto."
+    },
+    {
+     "tipo": "testo",
+     "testo": "«Lo so» rispondi. «Stavolta lo lascio.»"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "titolo": "Un'altra sera",
+   "libero": false,
+   "riga": "Tre segni davanti al giudice. Oppure hai negato, quando il museo o la valigia erano già a verbale.",
+   "blocchi": [
+    {
+     "tipo": "testo",
+     "testo": "Non è una prova a incastrarti. Sono le tue parole, messe in fila."
+    },
+    {
+     "tipo": "testo",
+     "testo": "Il giudice se le fa rileggere tutte, dalla prima. Poi si toglie gli occhiali. «In due giorni mi ha raccontato più di una sera» dice. «Me ne bastava una.»"
+    },
+    {
+     "tipo": "testo",
+     "testo": "È Quaglia a portarti la coperta. Sul modulo, alla voce «mestiere», ha scritto [i]estauo[/i]."
+    },
+    {
+     "tipo": "testo",
+     "testo": "«Le erre le aggiungo domani» dice. «Tanto, domani, è ancora qui.»"
+    }
+   ]
+  }
+ ]
+}

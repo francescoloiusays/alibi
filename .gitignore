@@ -1,0 +1,8 @@
+# rifatti da Godot
+.godot/
+# la versione web va sul ramo gh-pages, con tools/pubblica.sh
+build/web/
+# certificato e chiave di tools/telefono.py: restano sul Mac
+.telefono/
+__pycache__/
+.DS_Store

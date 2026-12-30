@@ -1,0 +1,85 @@
+Monte Carlo di Alibi: 5052 partite, 102006 risposte ricontrollate
+
+GUASTI: 0
+
+STORIA, come finisce (al giudice risponde a sorte se ammettere o negare)
+ DIFFICILE, il copione com'e' scritto
+  ricorda 0           87 partite   libero   8% (tra 4 e 16)    1:  2%  2:  3%  3:  2%  4:  2%  5:  5%  6: 85%
+  ricorda 2           95 partite   libero  17% (tra 11 e 26)   1:  5%  2:  1%  3: 11%  4:  8%  5:  4%  6: 71%
+  ricorda 4           95 partite   libero  25% (tra 18 e 35)   1:  4%  2: 15%  3:  6%  4:  9%  5:  1%  6: 64%
+  ricorda 6           96 partite   libero  25% (tra 17 e 35)   1: 10%  2:  4%  3: 10%  4:  9%  5:  4%  6: 61%
+  ricorda 8           88 partite   libero  32% (tra 23 e 42)   1: 11%  2:  7%  3: 14%  4: 14%  5:  7%  6: 48%
+  ricorda 12          83 partite   libero  53% (tra 42 e 63)   1: 16%  2: 16%  3: 22%  4: 18%  5: 12%  6: 17%
+  ricorda tutto       81 partite   libero  68% (tra 57 e 77)   1: 12%  2: 27%  3: 28%  4: 17%  5: 14%  6:  1%
+  non ragiona        155 partite   libero   5% (tra 2 e 9)     1:  1%  2:  3%  3:  1%  4:  3%  5:  1%  6: 92%
+ NORMALE, senza contare il tempo in piu'
+  ricorda 0           98 partite   libero  34% (tra 25 e 43)   1: 10%  2:  8%  3: 15%  4: 12%  5:  4%  6: 50%
+  ricorda 2           73 partite   libero  37% (tra 27 e 48)   1: 12%  2: 11%  3: 14%  4: 11%  5: 10%  6: 42%
+  ricorda 4           93 partite   libero  54% (tra 44 e 64)   1: 12%  2: 22%  3: 20%  4: 12%  5:  6%  6: 28%
+  ricorda 6           92 partite   libero  62% (tra 52 e 71)   1: 11%  2: 23%  3: 28%  4: 21%  5:  2%  6: 15%
+  ricorda 8           89 partite   libero  53% (tra 43 e 63)   1: 16%  2: 17%  3: 20%  4: 21%  5: 13%  6: 12%
+  ricorda 12          92 partite   libero  59% (tra 48 e 68)   1: 14%  2: 20%  3: 25%  4: 29%  5:  4%  6:  8%
+  ricorda tutto       87 partite   libero  62% (tra 52 e 72)   1: 10%  2: 25%  3: 26%  4: 23%  5: 15%  6:  0%
+  non ragiona        156 partite   libero   6% (tra 3 e 11)    1:  3%  2:  1%  3:  1%  4:  4%  5:  3%  6: 87%
+ FACILE, senza contare che si puo' rileggere
+  ricorda 0           93 partite   libero  66% (tra 55 e 74)   1: 22%  2: 18%  3: 26%  4: 19%  5:  8%  6:  8%
+  ricorda 2           83 partite   libero  64% (tra 53 e 73)   1:  8%  2: 27%  3: 29%  4: 22%  5:  4%  6: 11%
+  ricorda 4           68 partite   libero  66% (tra 54 e 76)   1: 22%  2: 13%  3: 31%  4: 25%  5:  7%  6:  1%
+  ricorda 6           86 partite   libero  65% (tra 55 e 74)   1: 12%  2: 30%  3: 23%  4: 24%  5:  9%  6:  1%
+  ricorda 8           83 partite   libero  65% (tra 54 e 74)   1: 18%  2: 25%  3: 22%  4: 24%  5: 11%  6:  0%
+  ricorda 12          91 partite   libero  70% (tra 60 e 79)   1: 16%  2: 24%  3: 30%  4: 20%  5: 10%  6:  0%
+  ricorda tutto      108 partite   libero  70% (tra 61 e 78)   1: 22%  2: 18%  3: 31%  4: 23%  5:  6%  6:  0%
+  non ragiona        168 partite   libero   5% (tra 3 e 10)    1:  2%  2:  1%  3:  2%  4:  5%  5:  4%  6: 86%
+ Chi non sbaglia mai
+  perfetto           180 partite   libero  76% (tra 69 e 81)   1: 26%  2: 24%  3: 26%  4: 24%  5:  0%  6:  0%
+
+STORIA, chi non legge le domande e segue uno schema
+  a caso              84 partite   libero   4% (tra 1 e 10)    1:  0%  2:  2%  3:  1%  4:  2%  5:  1%  6: 93%
+  due sì ogni tre     84 partite   libero   0% (tra 0 e 4)     1:  0%  2:  0%  3:  0%  4:  2%  5: 13%  6: 85%
+  no, sì, no, sì      84 partite   libero   0% (tra 0 e 4)     1:  0%  2:  0%  3:  0%  4:  0%  5: 13%  6: 87%
+  sempre no           84 partite   libero   0% (tra 0 e 4)     1:  0%  2:  0%  3:  0%  4:  0%  5:  0%  6:100%
+  sempre sì           84 partite   libero   0% (tra 0 e 4)     1:  0%  2:  0%  3:  0%  4:  0%  5: 20%  6: 80%
+  sì, no, sì, no      84 partite   libero   2% (tra 1 e 8)     1:  0%  2:  0%  3:  2%  4:  0%  5: 10%  6: 88%
+  un sì ogni tre      84 partite   libero   5% (tra 2 e 12)    1:  0%  2:  0%  3:  5%  4: 15%  5:  0%  6: 80%
+
+CASI SCIOLTI, vinti ai livelli 1-6 (in fondo il margine massimo, in punti)
+  ricorda 0          77%   45%   61%   38%   21%   17%   ±23
+  ricorda 2          82%   70%   69%   80%   41%   42%   ±22
+  ricorda 4          94%   87%   79%   79%   67%   65%   ±22
+  ricorda 6         100%   86%   78%   86%   92%   78%   ±23
+  ricorda 8         100%   84%  100%   83%   81%   84%   ±23
+  ricorda 12         96%   96%   96%   95%   83%   79%   ±22
+  ricorda tutto      88%   96%   91%   97%   91%   83%   ±20
+  non ragiona        30%    3%    6%    5%    0%    0%   ±16
+  a caso             29%   36%    7%   14%    7%   14%   ±26
+  due sì ogni tre    36%   43%    7%    0%    7%    0%   ±26
+  no, sì, no, sì     57%   57%   36%   14%    0%    0%   ±26
+  sempre no          14%    0%    0%    0%    0%    0%   ±26
+  sempre sì           0%    0%    0%    0%    0%    0%   ±26
+  sì, no, sì, no     71%   36%   21%   29%   21%    7%   ±26
+  un sì ogni tre     36%   43%   29%   29%    7%    0%   ±26
+
+QUANTO CONTA OGNI RISPOSTA (12 seguiti immaginati per il «sì» e 12 per il «no»)
+  capitolo 1: libera  92% (tra 88 e 95)   giusto sì   6% (tra 4 e 9)   giusto no   2% (tra 1 e 4)
+  capitolo 2: libera  31% (tra 27 e 37)   giusto sì  20% (tra 16 e 25)   giusto no  48% (tra 43 e 54)
+  capitolo 3: libera  85% (tra 81 e 89)   giusto sì   0% (tra 0 e 1)   giusto no  15% (tra 11 e 19)
+
+VARIETA'
+  Domande della storia: 60 su 60 uscite almeno una volta
+  Le piu' rare: malaspina_alibi_cinema (31), malaspina_alibi_osteria (46), malaspina_alibi_casa (52)
+  Domande dei casi sciolti: 89 su 89
+  Varianti di testo lette: 8 su 8
+  canarino     187 aperture diverse su 2340; due partite cominciano uguali nel 3.3% dei casi
+  giudice       55 aperture diverse su 2340; due partite cominciano uguali nel 7.5% dei casi
+  malaspina    163 aperture diverse su 702; due partite cominciano uguali nel 1.9% dei casi
+  quaglia      131 aperture diverse su 2340; due partite cominciano uguali nel 2.6% dei casi
+  valsecchi    184 aperture diverse su 1638; due partite cominciano uguali nel 1.8% dei casi
+  ispettore   1256 aperture diverse su 1320; due partite cominciano uguali nel 0.0% dei casi
+
+DURATA stimata (3,5 parole al secondo e 1,5 secondi per decidere)
+  capitolo 1       di solito 1.9 min (da 1.6 a 2.3)
+  capitolo 2       di solito 1.7 min (da 1.4 a 1.9)
+  capitolo 3       di solito 1.4 min (da 1.1 a 1.5)
+  capitolo 4       di solito 2.0 min (da 1.4 a 2.2)
+  capitolo 5       di solito 1.5 min (da 1.2 a 1.9)
+  un caso sciolto  di solito 0.7 min (da 0.5 a 1.1)

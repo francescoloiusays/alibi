@@ -1,0 +1,142 @@
+{
+	"canarino_calmo": {
+		"occhio_d": [
+			0.40433,
+			0.43539
+		],
+		"occhio_s": [
+			0.51126,
+			0.41763
+		]
+	},
+	"canarino_furioso": {
+		"occhio_d": [
+			0.40433,
+			0.43539
+		],
+		"occhio_s": [
+			0.51126,
+			0.41763
+		]
+	},
+	"giudice_calmo": {
+		"occhio_d": [
+			0.44325,
+			0.41798
+		],
+		"occhio_s": [
+			0.55675,
+			0.41798
+		]
+	},
+	"giudice_furioso": {
+		"occhio_d": [
+			0.44325,
+			0.41798
+		],
+		"occhio_s": [
+			0.55675,
+			0.41798
+		]
+	},
+	"ispettore_calmo": {
+		"occhio_d": [
+			0.4599,
+			0.41701
+		],
+		"occhio_s": [
+			0.57731,
+			0.41757
+		]
+	},
+	"ispettore_furioso": {
+		"occhio_d": [
+			0.4599,
+			0.41701
+		],
+		"occhio_s": [
+			0.57731,
+			0.41757
+		]
+	},
+	"malaspina_calmo": {
+		"occhio_d": [
+			0.42591,
+			0.41685
+		],
+		"occhio_s": [
+			0.54763,
+			0.41647
+		]
+	},
+	"malaspina_furioso": {
+		"occhio_d": [
+			0.42591,
+			0.41685
+		],
+		"occhio_s": [
+			0.54763,
+			0.41647
+		]
+	},
+	"quaglia_calmo": {
+		"occhio_d": [
+			0.42802,
+			0.41786
+		],
+		"occhio_s": [
+			0.54273,
+			0.41741
+		]
+	},
+	"quaglia_furioso": {
+		"occhio_d": [
+			0.42802,
+			0.41786
+		],
+		"occhio_s": [
+			0.54273,
+			0.41741
+		]
+	},
+	"rovere_calmo": {
+		"occhio_d": [
+			0.4833,
+			0.41643
+		],
+		"occhio_s": [
+			0.60774,
+			0.41784
+		]
+	},
+	"rovere_furioso": {
+		"occhio_d": [
+			0.4833,
+			0.41643
+		],
+		"occhio_s": [
+			0.60774,
+			0.41784
+		]
+	},
+	"valsecchi_calmo": {
+		"occhio_d": [
+			0.48427,
+			0.40613
+		],
+		"occhio_s": [
+			0.59917,
+			0.41878
+		]
+	},
+	"valsecchi_furioso": {
+		"occhio_d": [
+			0.48427,
+			0.40613
+		],
+		"occhio_s": [
+			0.59917,
+			0.41878
+		]
+	}
+}

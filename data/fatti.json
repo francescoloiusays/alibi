@@ -1,0 +1,72 @@
+{
+  "fatti": {
+    "luogo": {
+      "nome": "Dove",
+      "valori": {
+        "casa": "a casa", "porto": "al porto", "cinema": "al cinema Aurora", "osteria": "all'osteria"
+      }
+    },
+    "compagnia": {
+      "nome": "Con chi",
+      "valori": { "solo": "senza compagnia", "nina": "con Nina", "aldo": "con Aldo", "contessa": "con la Contessa" }
+    },
+    "mezzo": {
+      "nome": "Come",
+      "valori": { "nessuno": "senza spostarti", "piedi": "a piedi", "tram": "in tram", "auto": "in auto" }
+    },
+    "rientro": {
+      "nome": "Rientro",
+      "valori": {
+        "mai": "mai fuori di casa", "dieci": "prima delle dieci",
+        "mezzanotte": "tra le dieci e mezzanotte", "tardi": "dopo mezzanotte"
+      }
+    },
+    "oggetto": {
+      "nome": "In mano",
+      "valori": { "niente": "niente", "ombrello": "un ombrello", "valigia": "una valigia", "fiori": "un mazzo di fiori" }
+    },
+    "cena": {
+      "nome": "Cena",
+      "valori": { "digiuno": "nessuna cena", "zuppa": "una zuppa", "pesce": "del pesce", "formaggio": "del formaggio" }
+    }
+  },
+  "regole": [
+    {
+      "se": { "luogo": ["casa"] },
+      "allora": { "mezzo": ["nessuno"], "rientro": ["mai"], "oggetto": ["niente"] }
+    },
+    {
+      "se": { "luogo": ["porto", "cinema", "osteria"] },
+      "allora": { "mezzo": ["piedi", "tram", "auto"], "rientro": ["dieci", "mezzanotte", "tardi"] }
+    }
+  ],
+  "segreti": [
+    { "fatto": "compagnia", "valore": "nina", "testo": "Nina ha fatto sparire il quadro del museo. Il suo nome non deve uscire." },
+    { "fatto": "compagnia", "valore": "aldo", "testo": "Aldo ha venduto la campana della chiesa. Nessuno deve sapere che era con te." },
+    { "fatto": "compagnia", "valore": "contessa", "testo": "La Contessa risulta morta da tre anni. Nessuno deve sapere che era con te." },
+    { "fatto": "luogo", "valore": "porto", "testo": "Al porto è affondata la barca del sindaco. Nessuno deve sapere che eri lì." },
+    { "fatto": "luogo", "valore": "cinema", "testo": "Al cinema Aurora è sparito l'incasso. Nessuno deve sapere che eri lì." },
+    { "fatto": "luogo", "valore": "osteria", "testo": "All'osteria qualcuno ha avvelenato il pappagallo dell'oste. Nessuno deve sapere che eri lì." },
+    { "fatto": "mezzo", "valore": "auto", "testo": "Un'auto ha abbattuto la statua del fondatore. Nessuno deve sapere che eri in auto." },
+    { "fatto": "mezzo", "valore": "tram", "testo": "Sul tram delle nove è sparita una dentiera d'oro. Nessuno deve sapere che c'eri sopra." },
+    { "fatto": "oggetto", "valore": "valigia", "testo": "Nella valigia c'era il quadro. Nessuno deve sapere che la portavi tu." }
+  ],
+  "prove": [
+    { "id": "p_nina", "fatto": "compagnia", "valore": "nina", "testo": "Un fotografo vi ha ripresi insieme: lei e Nina." },
+    { "id": "p_aldo", "fatto": "compagnia", "valore": "aldo", "testo": "Aldo ha confermato: eravate insieme." },
+    { "id": "p_contessa", "fatto": "compagnia", "valore": "contessa", "testo": "Sulla sua giacca c'è il profumo della Contessa." },
+    { "id": "p_solo", "fatto": "compagnia", "valore": "solo", "testo": "Tre testimoni concordano: con lei non c'era nessuno." },
+    { "id": "p_porto", "fatto": "luogo", "valore": "porto", "testo": "Il guardiano del porto ha riconosciuto la sua faccia." },
+    { "id": "p_cinema", "fatto": "luogo", "valore": "cinema", "testo": "Nella sua tasca c'era un biglietto del cinema Aurora." },
+    { "id": "p_osteria", "fatto": "luogo", "valore": "osteria", "testo": "L'oste ha ancora il suo conto da pagare." },
+    { "id": "p_piedi", "fatto": "mezzo", "valore": "piedi", "testo": "Le sue scarpe sono consumate e piene di fango: andava a piedi." },
+    { "id": "p_tram", "fatto": "mezzo", "valore": "tram", "testo": "Il controllore del tram si ricorda di lei." },
+    { "id": "p_auto", "fatto": "mezzo", "valore": "auto", "testo": "La sua auto ieri sera ha preso una multa. A bordo c'era lei." },
+    { "id": "p_dieci", "fatto": "rientro", "valore": "dieci", "testo": "Il portiere l'ha vista rientrare prima delle dieci." },
+    { "id": "p_mezzanotte", "fatto": "rientro", "valore": "mezzanotte", "testo": "La vicina ha sentito la sua chiave alle undici di sera." },
+    { "id": "p_tardi", "fatto": "rientro", "valore": "tardi", "testo": "Il lattaio l'ha vista rientrare alle due di notte." },
+    { "id": "p_ombrello", "fatto": "oggetto", "valore": "ombrello", "testo": "Abbiamo trovato il suo ombrello. C'è scritto il nome." },
+    { "id": "p_valigia", "fatto": "oggetto", "valore": "valigia", "testo": "Un facchino ricorda la sua valigia. Pesava molto." },
+    { "id": "p_fiori", "fatto": "oggetto", "valore": "fiori", "testo": "La fioraia dice di averle venduto un mazzo di fiori." }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "fatti": {
+  "luogo": {"nome": "Dove", "valori": {"casa": "a casa", "museo": "al museo", "cinema": "al cinema Aurora", "osteria": "all'Osteria del Molo"}},
+  "compagnia": {"nome": "Con chi", "valori": {"solo": "nessuno", "nina": "Nina", "aldo": "Aldo, il fioraio", "contessa": "la contessa Altavilla"}},
+  "mezzo": {"nome": "Come", "valori": {"nessuno": "senza spostarsi", "piedi": "a piedi", "tram": "in tram", "auto": "in automobile"}},
+  "rientro": {"nome": "Rientro", "valori": {"mai": "mai fuori di casa", "dieci": "prima delle dieci", "mezzanotte": "tra le dieci e mezzanotte", "tardi": "dopo mezzanotte"}},
+  "oggetto": {"nome": "In mano", "valori": {"niente": "niente", "ombrello": "un ombrello", "valigia": "una valigia", "fiori": "dei fiori"}},
+  "cena": {"nome": "Cena", "valori": {"digiuno": "niente", "castagne": "castagne", "zuppa": "una zuppa", "pesce": "pesce"}}
+ },
+ "regole": [
+  {"se": {"luogo": ["casa"]}, "allora": {"mezzo": ["nessuno"], "rientro": ["mai"], "oggetto": ["niente"]}},
+  {"se": {"luogo": ["museo", "cinema", "osteria"]}, "allora": {"mezzo": ["piedi", "tram", "auto"], "rientro": ["dieci", "mezzanotte", "tardi"]}},
+  {"se": {"mezzo": ["tram"]}, "allora": {"rientro": ["dieci", "tardi"]}}
+ ],
+ "segreti": [
+  {"id": "museo", "capitolo": 1, "fatto": "luogo", "valore": "museo", "nome": "il museo", "avviso": "Il museo è uscito."},
+  {"id": "nina", "capitolo": 2, "fatto": "compagnia", "valore": "nina", "nome": "Nina", "avviso": "Nina è uscita."},
+  {"id": "valigia", "capitolo": 3, "fatto": "oggetto", "valore": "valigia", "nome": "la valigia", "avviso": "La valigia è uscita."}
+ ],
+ "stanze": {
+  "quaglia": {"capitolo": 1, "nome": "Brigadiere Quaglia", "a_chi": "a Quaglia", "domande": 8, "secondi": 8.0, "segni_visibili": true,
+   "nuovi": ["luogo", "mezzo"], "segreto": "museo", "cardini": ["quaglia_museo"]},
+  "valsecchi": {"capitolo": 2, "nome": "Dottoressa Valsecchi", "a_chi": "alla Valsecchi", "domande": 9, "secondi": 6.0, "segni_visibili": false,
+   "nuovi": ["compagnia", "rientro"], "segreto": "nina", "cardini": ["valsecchi_nina"], "prova": "valsecchi_undici"},
+  "malaspina": {"capitolo": 2, "nome": "Commissario Malaspina", "a_chi": "a Malaspina", "domande": 9, "secondi": 3.5, "segni_visibili": true,
+   "nuovi": ["compagnia", "rientro"], "segreto": "nina", "cardini": ["malaspina_nina"], "prova": "malaspina_undici"},
+  "canarino": {"capitolo": 3, "nome": "Il Canarino", "a_chi": "al Canarino", "domande": 8, "secondi": 0.0, "segni_visibili": false,
+   "nuovi": ["oggetto", "cena"], "segreto": "valigia",
+   "cardini": ["canarino_alibi_cinema", "canarino_alibi_casa", "canarino_alibi_osteria", "canarino_nina", "canarino_museo"]},
+  "rovere": {"capitolo": 4, "nome": "Professor Rovere", "a_chi": "a Rovere", "domande": 9, "secondi": 0.0, "segni_visibili": true},
+  "giudice": {"capitolo": 5, "nome": "Giudice Sanfelice", "a_chi": "al giudice", "domande": 6, "secondi": 0.0, "segni_visibili": true,
+   "nuovi": [], "segreto": "", "cardini": []}
+ },
+ "giudice": {
+  "valori": {
+   "luogo": {"casa": "a casa", "museo": "al museo", "cinema": "al cinema", "osteria": "all'osteria"},
+   "compagnia": {"nina": "Nina", "aldo": "Aldo, il fioraio", "contessa": "la contessa Altavilla"},
+   "rientro": {"dieci": "prima delle dieci", "mezzanotte": "tra le dieci e mezzanotte", "tardi": "dopo mezzanotte"},
+   "mezzo": {"piedi": "a piedi", "tram": "in tram", "auto": "in automobile"},
+   "oggetto": {"ombrello": "un ombrello", "valigia": "una valigia", "fiori": "dei fiori"},
+   "cena": {"castagne": "castagne", "zuppa": "una zuppa", "pesce": "del pesce"}
+  },
+  "intere": {
+   "compagnia": {"solo": "Qui leggo che con lei non c'era nessuno. Lo conferma?"},
+   "rientro": {"mai": "Non uscì mai di casa. Giusto?"},
+   "mezzo": {"nessuno": "Non si mosse di casa. È esatto?"},
+   "oggetto": {"niente": "Al signor Bo disse che in mano non aveva niente. È vero?"},
+   "cena": {"digiuno": "Per cena, niente. Conferma anche questo?"}
+  }
+ }
+}
